@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Protocol Architects</title>
 <meta name="description" content="Protocol Architects, a consulting practice in compliant measurement and accountable systems. Los Angeles.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
   :root { --bg:#f7f6f2; --ink:#1c1c1c; --muted:#5a5a5a; --rule:#d9d6cd; --accent:#1f4e79; }
   @media (prefers-color-scheme: dark) {
@@ -18,12 +21,25 @@
   .lede { font-size: 1.15rem; }
   hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
   .meta { color: var(--muted); font-size: .95rem; }
+  .mark { display: block; width: 72px; height: 72px; margin: 0 0 1.4rem; }
+  .mark .ink { stroke: var(--ink); }
+  .mark .proof { stroke: var(--accent); }
   a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--rule); }
   a:hover { border-bottom-color: var(--accent); }
 </style>
 </head>
 <body>
 <main>
+  <svg class="mark" viewBox="0 0 96 96" role="img" aria-label="Protocol Architects mark">
+    <g class="ink" fill="none" stroke-width="5" stroke-linejoin="miter">
+      <rect x="2.5" y="2.5" width="91" height="91"/>
+      <line x1="19" y1="52" x2="19" y2="15.5"/>
+      <polyline points="19,18 40,18 40,37 19,37"/>
+      <polyline points="49,52 63,18 77,52"/>
+      <line x1="54.5" y1="41" x2="71.5" y2="41"/>
+    </g>
+    <polyline class="proof" points="19,68 31.5,80.5 77,58" fill="none" stroke-width="5" stroke-linejoin="miter"/>
+  </svg>
   <h1>Protocol Architects</h1>
   <p class="lede">A consulting practice in compliant measurement and accountable systems.</p>
   <p>We design systems that have to answer to a buyer's compliance team, a measurement body and a regulator, and that can prove afterward they did what they said. We write the rules and the proof. The client's developers build.</p>
